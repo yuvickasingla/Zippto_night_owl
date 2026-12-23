@@ -1,0 +1,26 @@
+{
+ "trend": {
+  "slope_orders_per_user_per_week": -0.0033376140883902123,
+  "se": 0.0005125739676594411,
+  "p": 7.4414953202829e-11,
+  "first2_lift": 31.895009905407168,
+  "last4_lift": 7.459495589923426
+ },
+ "did_day_orders_per_week": -0.00662570142563349,
+ "did_ci": [
+  -0.014258651908460075,
+  0.0010072490571930957
+ ],
+ "day_orders_per_week_pre": 17906.875,
+ "day_orders_per_week_post": 18047.875,
+ "forecast_mape": 8.345215425524408,
+ "forecast_bias_pct": -2.1833866151481933,
+ "night_minutes": 12.51439866407661,
+ "day_minutes": 9.121946489545168,
+ "ontime_at_10": {
+  "False": 66.58401612378188,
+  "True": 28.35088436765157
+ },
+ "night_cm_after_refunds": -34.43791396926013,
+ "day_cm_after_refunds": 86.75904371844331
+}

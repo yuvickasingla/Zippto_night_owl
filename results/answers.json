@@ -1,0 +1,120 @@
+{
+ "Q1": [
+  {
+   "delivered_orders": 316981
+  }
+ ],
+ "Q2": [
+  {
+   "city": "Bengaluru",
+   "net_gmv": 32123771.74
+  },
+  {
+   "city": "Mumbai",
+   "net_gmv": 29164027.49
+  },
+  {
+   "city": "Gurugram",
+   "net_gmv": 17017372.66
+  },
+  {
+   "city": "Hyderabad",
+   "net_gmv": 16815852.52
+  }
+ ],
+ "Q3": [
+  {
+   "night_share_pct": 16.89
+  }
+ ],
+ "Q4": [
+  {
+   "is_night": true,
+   "aov": 475.08
+  },
+  {
+   "is_night": false,
+   "aov": 575.3
+  }
+ ],
+ "Q5": [
+  {
+   "is_night": true,
+   "on_time_pct": 80.31
+  },
+  {
+   "is_night": false,
+   "on_time_pct": 66.58
+  }
+ ],
+ "Q6": [
+  {
+   "is_night": true,
+   "cm_per_order": -21.52
+  },
+  {
+   "is_night": false,
+   "cm_per_order": 97.17
+  }
+ ],
+ "Q7": [
+  {
+   "city": "Hyderabad",
+   "night_cm_per_order": -52.14
+  },
+  {
+   "city": "Gurugram",
+   "night_cm_per_order": -50.65
+  },
+  {
+   "city": "Mumbai",
+   "night_cm_per_order": -9.41
+  },
+  {
+   "city": "Bengaluru",
+   "night_cm_per_order": -1.77
+  }
+ ],
+ "Q8": [
+  {
+   "night_repeat_pct": 85.72,
+   "night_customers": 8968
+  }
+ ],
+ "Q9": [
+  {
+   "is_night": true,
+   "refund_rate_pct": 2.719
+  },
+  {
+   "is_night": false,
+   "refund_rate_pct": 1.81
+  }
+ ],
+ "Q10": [
+  {
+   "duplicate_rows_removed": 3702
+  }
+ ],
+ "Q11": [
+  {
+   "raw_utc_rows": 102224
+  }
+ ],
+ "Q12": [
+  {
+   "g": "control",
+   "users": 20902,
+   "orders": 13589,
+   "night_orders_per_user": 0.6501,
+   "lift_vs_control_pct": 0.0
+  },
+  {
+   "g": "free_delivery",
+   "users": 21098,
+   "orders": 15754,
+   "night_orders_per_user": 0.7467,
+   "lift_vs_control_pct": 14.85
+  }
+ ]
+}
