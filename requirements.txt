@@ -6,3 +6,5 @@ duckdb
 scipy
 numpy
 reportlab
+
+matplotlib

@@ -1,11 +1,11 @@
-import json, pandas as pd, matplotlib; matplotlib.use("Agg")
+﻿import json, pandas as pd, matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt, pathlib
 from reportlab.platypus import *
 from reportlab.lib.styles import getSampleStyleSheet
 from reportlab.lib.pagesizes import A4
 from reportlab.lib import colors
-DASHBOARD_URL = ""   # fill in after deploying, then: python make_report.py
-REPO_URL = ""
+DASHBOARD_URL = "https://zipptonightowl-9to7aq4t2dnf4wnkt3ucrn.streamlit.app/"   # fill in after deploying, then: python make_report.py
+REPO_URL = "https://github.com/yuvickasingla/Zippto_night_owl"
 R = pathlib.Path("results"); A = json.load(open(R/"answers.json")); a = json.load(open(R/"audit.json"))
 ss = getSampleStyleSheet(); B = ss["BodyText"]; B.fontSize = 9.2; B.leading = 12
 C = ss["Code"]; C.fontSize = 6.3; C.leading = 7.6; C.leftIndent = 0
